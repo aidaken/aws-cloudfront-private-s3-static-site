@@ -1,0 +1,10 @@
+
+```json
+{
+  "Name": "oac-EXAMPLE",
+  "Description": "OAC for private S3 origin (SigV4)",
+  "OriginAccessControlOriginType": "s3",
+  "SigningBehavior": "always",
+  "SigningProtocol": "sigv4"
+}
+```
